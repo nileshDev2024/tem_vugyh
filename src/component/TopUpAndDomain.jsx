@@ -1,4 +1,5 @@
 import React from "react";
+import domain_img from "../assets/domain.png";
 const  TopUpAndDomain = () => {
   return (
     <section className="td-section">
@@ -51,7 +52,7 @@ const  TopUpAndDomain = () => {
             <div className="td-card">
               <img
                 className="td-img"
-                src="https://vughy.com/images/Picture16.png"
+                src={domain_img}
                 alt="Assign custom domain"
                 loading="lazy"
               />

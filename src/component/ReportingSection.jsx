@@ -1,4 +1,5 @@
 import React from "react";
+import enquiry_report_img from "../assets/enquiryreport.png";
 const  ReportingSection = ()=> {
   return (
     <section className="rp-section">
@@ -30,7 +31,7 @@ const  ReportingSection = ()=> {
           <article className="rp-card">
            
               <img
-                src="https://vughy.com/images/hello4.jpg"
+                src={enquiry_report_img}
                 alt="Micro filtering report"
                 className="rp-card-image"
               />

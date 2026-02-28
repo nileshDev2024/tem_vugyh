@@ -1,4 +1,5 @@
 import React from "react";
+import followup_image from "../src/assets/followup_img.png";
 
 const FollowUpSection = () => {
   return (
@@ -7,7 +8,7 @@ const FollowUpSection = () => {
         <div className="fu-media">
           <img
             className="fu-image"
-            src="https://vughy.com/images/Picture17.png"
+            src={followup_image}
             alt="Follow up dashboard"
           />
         </div>

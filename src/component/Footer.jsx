@@ -1,4 +1,5 @@
 import React from "react";
+import logoSrc from  "../assets/vughylogo.svg";
 const Footer = () => {
   return (
     <footer className="ft">
@@ -6,12 +7,7 @@ const Footer = () => {
         <div className="ft-grid">
           {/* Brand */}
           <div className="ft-brand">
-            <div className="ft-logo">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M3 16l7-12 3 5 8-1-9 12-2-5-7 1z" fill="currentColor" />
-              </svg>
-            </div>
-            <div className="ft-name">Vughy</div>
+            <img src={logoSrc} alt="Vughy" className="ft-logo-img" />
           </div>
 
           {/* Company */}
@@ -40,14 +36,17 @@ const Footer = () => {
           <div className="ft-col">
             <div className="ft-col-title">Legal</div>
             <ul className="ft-links">
-              <li><a href="privacy.html">Privacy Policy</a></li>
               <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
               <li><a href="#cookies">Cookie Policy</a></li>
               <li><a href="#sitemap">Site Map</a></li>
             </ul>
 
-            <div className="ft-col-title" style={{marginTop:12}}>Connect With Us</div>
+            <div className="ft-col-title" style={{ marginTop: 12 }}>
+              Connect With Us
+            </div>
             <div className="ft-contact">hello@yourdomain.com</div>
+
             <div className="ft-social">
               <a aria-label="Facebook" href="#" className="ft-icon">
                 <svg viewBox="0 0 24 24"><path d="M13 3h4v3h-3c-1 0-1 .5-1 1v2h4l-1 3h-3v9h-3v-9H8V9h2V7c0-2 1.3-4 3-4z" fill="currentColor"/></svg>

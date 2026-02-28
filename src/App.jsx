@@ -16,7 +16,7 @@ import HistorySections from './component/HistorySections'
 import TopUpAndDomain from './component/TopUpAndDomain'
 import FaqSection from './component/FaqSection'
 import CtaStartSection from './component/CtaStartSection'
-// import Footer from './component/Footer'
+import Footer from './component/Footer'
 
 function App() {
   return (
@@ -36,7 +36,7 @@ function App() {
     <TopUpAndDomain/>
     <FaqSection/>
     <CtaStartSection/>
-    {/* <Footer/> */}
+    <Footer/>
      </div>
          </>
   )

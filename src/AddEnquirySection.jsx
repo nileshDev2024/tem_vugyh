@@ -1,5 +1,5 @@
 import React from "react";
-
+import addenquiry_image from "../src/assets/addenquiry.png";
 
  const AddEnquiryAndGroupSection = () => {
   return (
@@ -34,7 +34,7 @@ import React from "react";
             <div className="eg-card">
               <img
                 className="eg-image"
-                src="https://vughy.com/images/Picture5.png"
+                src={addenquiry_image}
                 alt="Add enquiry form"
               />
             </div>
